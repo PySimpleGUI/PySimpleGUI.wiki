@@ -8,11 +8,13 @@ If you're looking for the latest documentation:
 
 [Full Documentation](https://pysimplegui.readthedocs.io/en/latest/)
 
-# Dev-Lastest Contents
+# Latest Additions
 
-New developments that you'll find in the Dev-Lastest branch!
+New developments that you'll find in the Master branch!
+
 To get them, just download the single file: `PySimpleGUI.py `from this branch and include it with your project files.
 
+These features are not yet pip-installable
 
 ## Keyboard capture
 In addition to button presses, forms can return individual key presses.  It can be used, for example, to detect the page-up and page-down keys for a PDF viewer.  To use this feature, there's a boolean setting in the FlexForm call return_keyboard_events that is set to True in order to get keys returned along with buttons.
