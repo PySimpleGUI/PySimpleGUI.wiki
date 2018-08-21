@@ -8,13 +8,11 @@ If you're looking for the latest documentation:
 
 [Full Documentation](https://pysimplegui.readthedocs.io/en/latest/)
 
-# Latest Additions
+# Dev-Lastest Contents
 
-New developments that you'll find in the Master branch!
-
+New developments that you'll find in the Dev-Lastest branch!
 To get them, just download the single file: `PySimpleGUI.py `from this branch and include it with your project files.
 
-These features are not yet pip-installable
 
 ## Keyboard capture
 In addition to button presses, forms can return individual key presses.  It can be used, for example, to detect the page-up and page-down keys for a PDF viewer.  To use this feature, there's a boolean setting in the FlexForm call return_keyboard_events that is set to True in order to get keys returned along with buttons.
@@ -76,7 +74,7 @@ New `Update `method for the `InputText` element.  Use it to "refresh" a persiste
 When keyboard key events are turned on, so is the mouse scrollwheel.  The scrollwheel is returned through the `button` return code.  The two values returned are: `MouseWheel:Up` and `MouseWheel:Down`
 
 ## Image Update Method
-Can change the image in a form that remains open after a button click.  An example application is an image viewer.  If you want to change the image being displayed, use `.Update` to change the image.
+Can change the image in a form that remains open after a button click.  An example application is an image viewer.  If you want to change the image being displayed, use `.Update` to change the image.  Also can make a new `PhotoImage` if the type passed in is `bytes`.
 
 ## Persistent form bug fix
 There was a bug where no return values were being sent when a form remained open.
@@ -92,3 +90,19 @@ It's now possible to control the justification setting for text elements at the 
 
 
 There is a hierarchy in terms of which setting will get used.  If the Text Element has a justification setting, then that will be used.  If not, then if the form level justification is set that will be used.  And finally, if not that, then the package-level justification is used (set using the `ChangeLookAndFeel`)
+
+## SaveAs Button and Button Type
+
+    FileSaveAs()
+    SaveAs()
+
+Use the element `FileSaveAs` or `SaveAs` to get this pre-defined button. It operates in the same way as the `FileBrowse` element.
+
+## More Shortcuts
+More shortcut buttons:
+
+    Exit()
+    Save()
+
+## Scrollbar on Listbox
+Finally have working scrollbars on Listbox Elements and fixed the sizing problem on Output elements.
