@@ -56,3 +56,12 @@ Use realtime keyboard capture by calling
         `elif value is None:`
             `break`
 
+### Default Focus Control
+Normally PySimpleGUI will set the focus for you.  In some forms you don't want any buttons to have focus.  To turn off the automatic focus feature, set` use_default_focus=false` in the call to `FlexForm`.
+
+### InputText Element Update Method
+New `Update `method for the `InputText` element.  Use it to "refresh" a persistent form (one that stays open).  The value in the input field will change to the value in the call to `Update`.
+
+### Mouse Scroll Wheel
+When keyboard key events are turned on, so is the mouse scrollwheel.  The scrollwheel is returned through the `button` return code.  The two values returned are: `MouseWheel:Up` and 'MouseWheel:Down'
+
