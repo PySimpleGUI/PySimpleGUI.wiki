@@ -65,3 +65,8 @@ New `Update `method for the `InputText` element.  Use it to "refresh" a persiste
 ### Mouse Scroll Wheel
 When keyboard key events are turned on, so is the mouse scrollwheel.  The scrollwheel is returned through the `button` return code.  The two values returned are: `MouseWheel:Up` and `MouseWheel:Down`
 
+## Persistent form bug fix
+There was a bug where no return values were being sent when a form remained open.
+
+## Spiffy demo of a PDF viewer
+Thanks to Jorj McKie for creating a PDF viewer based on PySimpleGUI.  It takes advantage of these new keyboard features and the InputText.Update
