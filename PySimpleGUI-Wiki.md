@@ -106,3 +106,14 @@ More shortcut buttons:
 
 ## Scrollbar on Listbox
 Finally have working scrollbars on Listbox Elements and fixed the sizing problem on Output elements.
+
+## Button Update
+Can update a Button Element's text and colors using the new Update method.
+
+## Text Update
+Can update a Text Element's colors using the Update method.
+
+## Listbox Update
+Can update a Listbox Element's contents using Update method
+
+## Get method for Checkbox, InputText
