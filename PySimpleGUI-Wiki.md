@@ -10,8 +10,9 @@ If you're looking for the latest documentation:
 
 # Dev-Lastest Contents
 
-New developments that you'll find in the Dev-Lastest branch!
-To get them, just download the single file: `PySimpleGUI.py `from this branch and include it with your project files.
+AUG 24 - MERGED DEV-LATEST into Master.... Master now has all these features!
+
+To get them, just download the single file: `PySimpleGUI.py `from the Master branch and include it with your project files.
 
 
 ## Keyboard capture
@@ -107,13 +108,20 @@ More shortcut buttons:
 ## Scrollbar on Listbox
 Finally have working scrollbars on Listbox Elements and fixed the sizing problem on Output elements.
 
-## Button Update
-Can update a Button Element's text and colors using the new Update method.
+## Listbox, Text, Button Elements - Update method
+Can now update these Elements on the fly using the Update call.
 
-## Text Update
-Can update a Text Element's colors using the Update method.
+## Text wrapping changes
+Text wrapping, particularly in MsgBoxes has been a little off.  The size of the Window tended to be larger than needed.
 
-## Listbox Update
-Can update a Listbox Element's contents using Update method
+Made changes that should tighten up all forms with Text that is determining the size of the form.
 
-## Get method for Checkbox, InputText
+## MIDI Playback Demo
+Added a new Demo Application -  MIDI file player using the `mido` package.
+
+## Get Methods
+Added a Get method to Checkbox, TextInput, Multiline Elements so that fields can be polled without reading the entire form.
+
+## PNG File View Demo
+Added a new Demo Application - PNG File Viewer
+
