@@ -105,7 +105,7 @@ See the file Demo_Font_Sizer.py for a demonstration of a slider and spinbox elem
 
 
 ## Look and Feel Themes
-Added several new look and feel themes.  `111` is a new one that's particularly nice.  New ones to try include:
+Added several new look and feel themes.  `Dark` is a new one that's particularly nice.  New ones to try include:
 
     Dark
     Black
