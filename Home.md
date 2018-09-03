@@ -8,75 +8,116 @@ If you're looking for the latest documentation:
 
 [Full Documentation](https://pysimplegui.readthedocs.io/en/latest/)
 
-# Master Branch - Recent Changes
+# Master and Dev-Latest Branches - Recent Changes
 
-Last Master Branch merge - Aug 28
-
-To get the latest, just download the single file: `PySimpleGUI.py `from the Master branch and include it with your project files.
-
-## Canvas Element
-This Element is the first that openly exposes tkinter internals.  Now you can get a Canvas Element, used tkinter to draw on the canvas and show it in your form.  This Element was used to create the Matplotlib demos.
-
-## Frame Element
-Like the Canvas Element this element exposes the a tkinter widget.  In this case it's a Frame widget.  Use it however you want using tkinter calls and then refresh your form to have it displayed.
-
-## Padding Added to All Elements
-It's possible to change the padding around elements at the pixel level.  Each element has a parameter `pad` that represents the padding that will be used around the element.  Now it's possible to perfectly line up elements.
-
-## Files Browse Button
-If you want to open multiple files using a Browse button you can do so using the `FilesBrowse` button call instead of calling`FileBrowse`.  The list of files that is filled into the 'target' InputText element is a string of the selected files separated by ;'s.   This mechanism may change in the future, but for now that's how it work.
-
-## More Button Settings
-
-Buttons now have their own default size.  Previously Button Elements defaulted to the default Element size which is generally (40, 1), a value way too big for buttons.  The result is that the caller almost always ended up specifying a size on their buttons.  
-
-Changing the default Button Element size can be done in 2 places. Call `SetOptions` with the parameter `button_element_size`.  To set the default size for buttons at the form level, specify `default_button_element_size` in the call to `FlexForm`, when the form is created.
-
-As previously mentioned, the default button color is no longer white on blue.  It's whatever the system setting is.
+Odds are that the Dev-latest branch is only a few days old, and the Master Branch isn't much older than that.  For that reason, I won't distinguish what's been merfed into Master as all of it will end up in the Master Branch within a few days.
 
 
-## Fixes For Mac
-The Mac struggles with button colors!  Needed to set the default button color to be the system default color for buttons.  Windows and Linux machines don't seem to have this problem.  The net effect is one some people have been asking for.... Button colors now default to the system color scheme.  You can always call `SetOptions` or `ChangeLookAndFeel` at the top of your script if you're not happy with the new gray buttons.
+## *`Popup` - The new name for `MsgBox`*
 
-## Listbox Select Capture
+Going forward, you should not be using the MsgBox call, instead replace with a call to Popup. 
 
-This turned out to be a **really cool** feature!  It is used in the Demo_Matplotlib_Multiple.
-![matplotlib](https://user-images.githubusercontent.com/13696193/44751763-09009300-aae7-11e8-91dc-76a01b5fbaa1.jpg)
+There have been a series of name changes recently.  This was done in an effort to make the package more consistent in the overall naming as well as an attempt to find terms that are easier to remember or understand.  MsgBox or "message box" is a term that a programmer that has used a GUI will immediately recognize, but a beginner is less likely to be able to guess that MsgBox means.
 
-The way it works is that as soon as the user clicks on one of the items in the Listbox on the left, the form returns immediately.  When the form returns, you simply handle it just like a button was pressed.  The value of the Listbox can be read from the return values.
+However, the term "popup" in the context of windows, everyone knows.  Everyone knows what a "popup window" is.  
 
-Enabling the Listbox immediate return feature is done in the Listbox Element itself.  The parameter `select_submits` indicates that anytime an item is chosen from the list, then the form 'submits' or returns to the caller. 
+As a result, there are a number of new function calls with the word "Popup" which include:
 
-Reading the value of the Listbox is done in exactly the same was as if a button was clicked.  The value will be returned in the list or dictionary of return values along with a button value of '' (an empty string).
+    Popup,PopupOk
+    PopupYesNo
+    PopupCancel
+    PopupOkCancel 
+    PopupError
+    PopupTimed, PopupAutoClose
 
-## Matplotlib Integration & Demos
-This is another fun one!  You'll need to add a little bit of "helper" code to your Matplotlab or Pyplot code in order to hook it up to PySimpleGUI.  Check out the file `Demo_Matplotlab_Multiple.py` or `Demo_Matplotlib.py` for a demonstration on how to wire it all up.
+These functions look like this when called:
 
-There is also an animated demo called `Demo_Matplotlib_Animated.py`.
+![snap0256](https://user-images.githubusercontent.com/13696193/44957394-1380ab00-aea0-11e8-98b1-1ab7d7bd5b37.jpg)
 
-![matplotlib animated](https://user-images.githubusercontent.com/13696193/44752177-49acdc00-aae8-11e8-9f38-499664f51abc.jpg)
+![snap0261](https://user-images.githubusercontent.com/13696193/44957396-14194180-aea0-11e8-8eef-bb2e1193ecfa.jpg)
 
+![snap0260](https://user-images.githubusercontent.com/13696193/44957397-14b1d800-aea0-11e8-950b-6d0b4f33841a.jpg)
 
-## Spiffy demo of a PDF viewer
-Thanks to Jorj McKie for creating a PDF viewer based on PySimpleGUI.  It takes advantage of these new keyboard features, the `InputText.Update` and the `Image.Update`
+![snap0259](https://user-images.githubusercontent.com/13696193/44957398-14b1d800-aea0-11e8-9e88-c2b36a248447.jpg)
 
-## MIDI Playback Demo
-Added a new Demo Application -  MIDI file player using the `mido`  MIDI package.
+![snap0258](https://user-images.githubusercontent.com/13696193/44957399-154a6e80-aea0-11e8-9580-e716f839d400.jpg)
 
+![snap0257](https://user-images.githubusercontent.com/13696193/44957400-167b9b80-aea0-11e8-9d42-2314f24e62de.jpg)
 
-![midi player with progress](https://user-images.githubusercontent.com/13696193/44592440-957d1f80-a78e-11e8-998a-620066c25625.jpg)
-
-
-
-## PNG File View Demo
-Added a new Demo Application - PNG File Viewer
-
-## Chatterbot GUI Front End
-GUI for both the training and the chat operations for the [Chatterbot Machine Learning program](https://github.com/gunthercox/ChatterBot).
-
-![chatterbot training](https://user-images.githubusercontent.com/13696193/44613284-883c5100-a7df-11e8-9836-324a4b869d6a.jpg)
+![snap0264](https://user-images.githubusercontent.com/13696193/44957595-9e15da00-aea1-11e8-8909-6b6121b74509.jpg)
 
 
-![chatterbot chat window 3](https://user-images.githubusercontent.com/13696193/44613285-883c5100-a7df-11e8-86bb-d605c9c9e9c8.jpg)
+There are also a number of input dialog boxes with popup in the name.  These calls are the high-level input calls that include:
+ - `PopupGetString` - get a single line of text
+ - `PopupGetFile` - get a filename
+ - `PopupGetFolder` - get a folder name
 
+![popupgettext](https://user-images.githubusercontent.com/13696193/44957281-8721b880-ae9e-11e8-98cd-d06369f4187e.jpg)
+
+
+![popupgetfile](https://user-images.githubusercontent.com/13696193/44957857-2fd31680-aea5-11e8-8eb7-f6b91c202cc8.jpg)
+
+
+![popupgetfolder](https://user-images.githubusercontent.com/13696193/44957861-45484080-aea5-11e8-926c-cf607a45251c.jpg)
+
+## PopupNoWait
+This is one great little debugging aid!  You can display a message in a pop-up window without blocking.  
+
+Be careful however as the order you close the windows matters.  When you have no windows open at all and you create a window, the other windows created after that first window will be tied to the first window. Close that initial window and it will also close other windows.
+
+    sg.PopupNoWait('My valiables include', x, y , z)
+
+One place it's particularly handy for is when you're going to be creating a window/form based on some variables.  It can be advantageous to have their values visible on the screen even before you open your main window.
+
+
+## Default icon
+
+Notice how in the above screenshots the typical bland tkinter icon is gone, instead replaced by the PySimpleGUI icon.  Don't like the PySimpleGUI icon?  Then replace it.  This package is meant to be customized.
+
+
+## Option Menu Element
+
+Discovered a cool tkinter widget that I didn't know existed.  It's like a combo-box, but has a slightly different look.
+
+![menu option](https://user-images.githubusercontent.com/13696193/44966466-53c84380-af09-11e8-9380-6166e91649dc.jpg)
+
+## Scrollable Columns!
+
+This is a big damned deal, particularly for applications needing to display tables that are larger than 1 screen.  Use the new `scrollable` option when you create the Column Element.  The size is specified in Pixels.  
+
+## Fill in Form - Bulk Fill Operation
+
+New feature - "Bulk initialize" operation.  This enables you to set all or some of the form's values.  Use it to load your form's values.  Access by calling `form.Fill(values_as_dictionary)`.
+
+This was a user request.... so speak up if you need something that is not yet in PySimpleGUI.  It may not be in there today, but it could be in there tomorrow if the idea is good enough.
+
+## "change_submits" Argument
+
+Some Elements have a new capability added to them.... the ability to immediately report changes back to the caller.  These are incredibly powerful capabilities as it enables one graphic element to affect another in a real-time manner.
+
+Sliders, spinners, and listboxes all support the `change_submits` Boolean parameter.
+
+When an Element that has `change_submits` set to True will cause a form to immediately return back to the caller as soon as its value changes.  The form.Read() function call will return with the button value equal to `''`.   Note this is different than if a button return value is `None` which indicates a form has closed.
+
+The "browser" demos such as Matplotlib and Cookbook, both use a listbox that immediately reacts to use input.
+
+See the file Demo_Font_Sizer.py for a demonstration of a slider and spinbox element interacting with each other.
+
+
+## Look and Feel Themes
+Added several new look and feel themes.  `111` is a new one that's particularly nice.  New ones to try include:
+
+    Dark
+    Black
+    Tan
+    TanBlue
+    DarkTanBlue
+    DarkAmber
+    DarkBlue
+    Reds
+    Green
+
+Reminder on how to change themes... to change to dark theme:
+
+    sg.ChangeLookAndFeel('Dark')
 
