@@ -103,6 +103,8 @@ The "browser" demos such as Matplotlib and Cookbook, both use a listbox that imm
 
 See the file Demo_Font_Sizer.py for a demonstration of a slider and spinbox element interacting with each other.
 
+Note - is you previously used the parameter `return_submits` when creating a Listbox, you need to change this parameter to `change_submits`.  Sorry about that!
+
 
 ## Look and Feel Themes
 Added several new look and feel themes.  `Dark` is a new one that's particularly nice.  New ones to try include:
