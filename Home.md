@@ -121,3 +121,15 @@ Reminder on how to change themes... to change to dark theme:
 
     sg.ChangeLookAndFeel('Dark')
 
+## form.FindElement - Looking Up Elements By Key
+
+Sometimes things come together just right.... by accident.... 
+
+The keys used to define the dictionary of return values can be used to update elements.
+
+In the past, if an element's value was to be updated by the form after the element had been placed into a form, then a copy of the element needed to be kept so that it can be modified.  Now instead of retaining a copy of the element, it can be easily  looked up using the key.  This works for "output" elements too like Text Elements because all Elements can now have a key associated with them.
+
+The effect was that the code compressed as these variables used to hold elements were no longer needed.  Here's how code using this new variable looks:
+
+    form.FindElement('text').Update('this is the new value')
+
