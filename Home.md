@@ -8,9 +8,49 @@ If you're looking for the latest documentation:
 
 [Full Documentation](https://pysimplegui.readthedocs.io/en/latest/)
 
-# Master and Dev-Latest Branches - Recent Changes
+# Master and Dev-Latest Branches - After release 2.20
 
-## SEPT 4, 2018 - RELEASE 2.20
+These features you can only get from the GitHub branches. Pip install won't give you these, only GitHub will
+
+## Buttons can target Text Elements & Buttons can have keys / data
+Previously the "Browse" buttons had a "target" that was an Input Element.   You can now target Text Elements too so that the value is a read-only one.
+
+If you Target a Text Element or if you don't have *any target*, then you must get the value from the button itself.  So.... buttons can have values now, if they have a key. You must have a key for this to work.
+
+This layout will return 2 button values:
+
+    layout = [  
+                [sg.FileBrowse(key='button key')],  
+                [sg.Text('File goes here', ), sg.FileBrowse(key='second button')],  
+                [sg.Ok(), sg.Cancel()]  
+             ]
+
+The first button has no target so the only way to get the browsed data is to look at the key.  The second one has a text target.  The only way to get that value is also the button's key.
+
+## Calendar Button Element
+A new Element!  The Calendar Button Element is a new type of element.  When you click the button, it will open a calendar date chooser.  The date chosen is stored in the button itself.  You can read the entered date using the key associated with the button
+
+    import PySimpleGUI as sg  
+      
+    layout = [[sg.T('Calendar Test')],  
+              [sg.CalendarButton('Choose Date', key='date')],  
+              [sg.Ok(key=1)]]  
+      
+    form = sg.FlexForm('Calendar')  
+    b,v = form.LayoutAndRead(layout)  
+    sg.Popup(v['date'])
+
+
+## form.SaveToDisk, form.LoadToDisk
+
+Have you ever want a way to "save settings" in a form?
+
+Now you can easily do it for your entire form using the form.SaveToDisk method.  This enables you to easily create a way to quickly load previously saved form values.
+
+Still working on a good demo script for this one.  Plan is to combine with a Combo Element that has  change_submits set.  This enables showing a list of previously saved setting that can be chosen and then loaded.  Saving the settings is easy too. 
+
+
+# SEPT 4, 2018 - RELEASE 2.20
 
 ### Released a large set of changes including:
 
@@ -37,7 +77,7 @@ If you're looking for the latest documentation:
 
 More information on some of the notable features....
 
-## *`Popup` - The new name for `MsgBox`*
+## *`Popup` - The new name for `MsgBox`*  EVERYONE STOP USING MsgBox or your code will soon break!
 
 Going forward, you should not be using the MsgBox call, instead replace with a call to Popup. 
 
@@ -158,4 +198,8 @@ In the past, if an element's value was to be updated by the form after the eleme
 The effect was that the code compressed as these variables used to hold elements were no longer needed.  Here's how code using this new variable looks:
 
     form.FindElement('text').Update('this is the new value')
+
+--------------
+
+
 
