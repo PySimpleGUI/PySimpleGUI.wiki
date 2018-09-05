@@ -10,8 +10,29 @@ If you're looking for the latest documentation:
 
 # Master and Dev-Latest Branches - Recent Changes
 
-Odds are that the Dev-latest branch is only a few days old, and the Master Branch isn't much older than that.  For that reason, I won't distinguish what's been merfed into Master as all of it will end up in the Master Branch within a few days.
+## SEPT 4, 2018 - RELEASE 2.20
 
+### Released a large set of changes including:
+Renaming of the MsgBox functions to Popup. 
+Renaming GetFile, etc, to PopupGetFile. 
+High-level windowing capabilities start with Popup
+PopupNoWait/PopupNonblocking, PopupNoButtons
+default icon added
+change_submits option for Listbox/Combobox/Slider/Spin/
+New OptionMenu element
+updating elements after shown
+system default color option for progress bars
+new button type (Dummy Button) that only closes a window
+SCROLLABLE Columns!! (yea, playing in the Big League now)
+LayoutAndShow function removed
+form.Fill - bulk updates to forms
+FindElement - find element based on key value (ALL elements have keys now)
+no longer use grid packing for row elements (a potentially huge change)
+scrolled text box sizing changed
+new look and feel themes (Dark, Dark2, Black, Tan, TanBlue, DarkTanBlue, DarkAmber, DarkBlue, Reds, Green)
+
+
+More information on some of the notable features....
 
 ## *`Popup` - The new name for `MsgBox`*
 
