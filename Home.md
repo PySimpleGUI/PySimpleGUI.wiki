@@ -8,7 +8,9 @@ If you're looking for the latest documentation:
 
 [Full Documentation](https://pysimplegui.readthedocs.io/en/latest/)
 
-# Master and Dev-Latest Branches - After release 2.20
+# Release 2.30 - Sept 6th.   NEW FEATURES
+
+Some Demos changed that rely on features only found in 2.30 so be sure and do yet another pip install to pick up 2.30.
 
 These features you can only get from the GitHub branches. Pip install won't give you these, only GitHub will
 
@@ -16,15 +18,15 @@ These features you can only get from the GitHub branches. Pip install won't give
 
 ![borderless 2](https://user-images.githubusercontent.com/13696193/45166637-830ad900-b1c5-11e8-8972-950100477ec5.jpg)
 
-This one is seriously cool!  By setting the flag no_titlebar in your call to FlexForm, you too can work with windows that have no ugly titlebar on them.
+This one is seriously cool! You can expect a healthy dose of borderless windows in the upcoming demos.
+
+By setting the flag no_titlebar in your call to FlexForm, you too can work with windows that have no ugly titlebar on them.
 
 The way you move these windows is the lazy way, by clicking anywhere on the window and dragging your mouse.
 
 Be sure and make an "exit" button or you'll be running task manager to close your windows.
 
 Your Python programs never looked this good before!
-
-
 
 ## Buttons can target Text Elements & Buttons can have keys / data
 Previously the "Browse" buttons had a "target" that was an Input Element.   You can now target Text Elements too so that the value is a read-only one.
