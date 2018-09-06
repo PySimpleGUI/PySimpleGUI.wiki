@@ -12,6 +12,20 @@ If you're looking for the latest documentation:
 
 These features you can only get from the GitHub branches. Pip install won't give you these, only GitHub will
 
+## Borderless Windows!
+
+![borderless 2](https://user-images.githubusercontent.com/13696193/45166637-830ad900-b1c5-11e8-8972-950100477ec5.jpg)
+
+This one is seriously cool!  By setting the flag no_titlebar in your call to FlexForm, you too can work with windows that have no ugly titlebar on them.
+
+The way you move these windows is the lazy way, by clicking anywhere on the window and dragging your mouse.
+
+Be sure and make an "exit" button or you'll be running task manager to close your windows.
+
+Your Python programs never looked this good before!
+
+
+
 ## Buttons can target Text Elements & Buttons can have keys / data
 Previously the "Browse" buttons had a "target" that was an Input Element.   You can now target Text Elements too so that the value is a read-only one.
 
@@ -48,6 +62,7 @@ Have you ever want a way to "save settings" in a form?
 Now you can easily do it for your entire form using the form.SaveToDisk method.  This enables you to easily create a way to quickly load previously saved form values.
 
 Still working on a good demo script for this one.  Plan is to combine with a Combo Element that has  change_submits set.  This enables showing a list of previously saved setting that can be chosen and then loaded.  Saving the settings is easy too. 
+
 
 
 # SEPT 4, 2018 - RELEASE 2.20
