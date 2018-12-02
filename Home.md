@@ -6,7 +6,7 @@ If you're looking for the latest documentation:
 
 [Cookbook](https://pysimplegui.readthedocs.io/en/latest/cookbook/)
 
-[Full Documentation](https://pysimplegui.readthedocs.io/en/latest/)
+[Full Documentation](http://www.PySimpleGUI.org)
 
 # Release 2.30 - Sept 6th.   NEW FEATURES
 
