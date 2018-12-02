@@ -2,9 +2,9 @@
 
 If you're looking for the latest documentation:
 
-[Tutorial](https://pysimplegui.readthedocs.io/en/latest/tutorial/)
+[Tutorial](http://Tutorial.PySimpleGUI.org)
 
-[Cookbook](https://pysimplegui.readthedocs.io/en/latest/cookbook/)
+[Cookbook](http://Cookbook.PySimpleGUI.org)
 
 [Full Documentation](http://www.PySimpleGUI.org)
 
