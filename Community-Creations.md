@@ -26,3 +26,4 @@ A fork of a simple YouTube video downloader program that was modified.  Added th
 https://github.com/PySimpleGUI/YTDownloader
 
 ![yt downloader 2](https://user-images.githubusercontent.com/46163555/100232022-ca402a00-2ef5-11eb-995a-1a611cb7a932.gif)
+-----------------
