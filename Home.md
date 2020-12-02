@@ -27,3 +27,13 @@ https://github.com/PySimpleGUI/YTDownloader
 
 ![yt downloader 2](https://user-images.githubusercontent.com/46163555/100232022-ca402a00-2ef5-11eb-995a-1a611cb7a932.gif)
 -----------------
+
+## NotepadPy+
+
+A simple application built using PySimpleGUI to allow documenting text files, saving, printing, note statistics, etc..
+
+**Source Code** @ https://github.com/sauravmishra1710/Python-GUI-with-PySimpleGUI/blob/main/Sample%20GUI%20Implementation/notepad.py
+
+**Executable** @ https://github.com/sauravmishra1710/Python-GUI-with-PySimpleGUI/tree/main/Sample%20Executables/NotepadPy%2B.
+
+![NotepadPy+](https://github.com/sauravmishra1710/Python-GUI-with-PySimpleGUI/blob/main/Sample%20Executables/NotepadPy%2B/NotepadPy%2B%20Demo.gif)
