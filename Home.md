@@ -37,3 +37,17 @@ A simple application built using PySimpleGUI to allow documenting text files, sa
 **Executable** @ https://github.com/sauravmishra1710/Python-GUI-with-PySimpleGUI/tree/main/Sample%20Executables/NotepadPy%2B.
 
 ![NotepadPy+](https://github.com/sauravmishra1710/Python-GUI-with-PySimpleGUI/blob/main/Sample%20Executables/NotepadPy%2B/NotepadPy%2B%20Demo.gif)
+------------------
+
+## Tic-Tac-Toe
+
+The classic tic-tac-toe Game using PySimpleGUI
+
+**Source Code** @ https://github.com/sauravmishra1710/Tic-Tac-Toe-using-PySimpleGUI/blob/main/tic_tac_toe_v1.py
+
+**Design pattern**: Multiple Windows Using read_all_windows() @
+https://github.com/PySimpleGUI/PySimpleGUI/blob/master/DemoPrograms/Demo_Design_Pattern_Multiple_Windows1.py
+
+**Game Demo**
+
+![Tic-Tac-Toe](https://github.com/sauravmishra1710/Tic-Tac-Toe-using-PySimpleGUI/blob/main/tic-tac-toe.gif)
