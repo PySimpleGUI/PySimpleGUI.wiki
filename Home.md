@@ -67,3 +67,14 @@ A Pure Python PDFViewer, which provides almost all functionalities you want from
 **GitHub Repo:** https://github.com/Zain-Bin-Arshad/pdf-viewer 
 
 ![5xVcJDdb75](https://user-images.githubusercontent.com/49767636/101292582-3abe4380-3832-11eb-86e5-0f85c80c4c72.gif)
+
+-----------------------------------
+## Spacestills
+
+A NASA TV still frame viewer.
+
+**Repo**: https://github.com/pamoroso/spacestills
+
+![Spacestills](https://github.com/pamoroso/spacestills/raw/master/spacestills.jpg)
+
+-----------------------------------
