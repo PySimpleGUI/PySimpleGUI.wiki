@@ -6,5 +6,5 @@ Work Time is my first open source software (OSS) useful for remote working.  Thi
 https://github.com/ippy-cs/Python/blob/2630fc2eccf22bdfb18dd2237a24eb8b7b0a661c/worktime.py
 
 worktime.mp4
-
+![](https://github.com/ippy-cs/Python/blob/2630fc2eccf22bdfb18dd2237a24eb8b7b0a661c/README.md)
 -----------------------------------
