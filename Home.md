@@ -96,3 +96,14 @@ https://github.com/Fethbita/eMRTD_face_access
 
 ![eMRTD_face_access](https://raw.githubusercontent.com/Fethbita/eMRTD_face_access/main/docs/images/demo.gif)
 -----------------------------------
+
+## SiTiDiUI
+
+Simple Timing Diagram generator, with a graphical user interface.
+
+https://github.com/GitNeff/SiTiDiUI
+
+![SiTiDiUI Screenshot](https://github.com/GitNeff/SiTiDiUI/blob/main/SiTiDiUI_ss.gif)<!-- .element width="400" -->
+
+-----------------------------------
+
