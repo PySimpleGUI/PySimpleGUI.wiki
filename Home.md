@@ -4,7 +4,7 @@ Since I retired (68y) I found it necessary to combat my flailing memory. I decid
 
 https://github.com/eliffile/eliffile
 
-![GCM](https://user-images.githubusercontent.com/98583882/151640896-72a5d68a-10c2-4d40-bf44-7d6dde3e44e2.png)
+
 
 -----------------------------------
 ```
