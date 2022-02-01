@@ -1,24 +1,16 @@
-
-
-
------------------------------------
-```
------------------------------------
 ## HASH VERIFY
 
 Verify hashes of downloaded files in an easy way.
 
-* Download a file and copy the hash
-* Pick the file in the apps fiel browser
-* Paste the HASH
-* Press verify and watch the results return to the right
+- Download a file and copy the hash
+- Pick the file in the apps fiel browser
+- Paste the HASH
+- Press verify and watch the results return to the right
 
 [HASH Verify repository](https://github.com/CRPrinzler/HASH-verify)
 
 ![HASH Verify easy GUI for file verification](https://user-images.githubusercontent.com/11914696/139497721-df9494e8-cc57-43f4-b600-6e8062b04542.png)
 
-
------------------------------------
 
 ## DocuPort PSG
 
@@ -29,7 +21,6 @@ Application for providing quick and easy access to various chapters from the PyS
 ![DocuPort_PSG_GUI](https://github.com/schlopp96/DocuPort_PSG/blob/master/DP_PSG_screenshot.png?raw=true)
 
 ![DocuPort_PSG_CLI](https://github.com/schlopp96/DocuPort_PSG/blob/master/DP_PSG_CLI_screenshot.png?raw=true)
------------------------------------
 
 ## YouTube Downloader
 
@@ -38,7 +29,6 @@ A fork of a simple YouTube video downloader program that was modified.  Added th
 https://github.com/PySimpleGUI/YTDownloader
 
 ![yt downloader 2](https://user-images.githubusercontent.com/46163555/100232022-ca402a00-2ef5-11eb-995a-1a611cb7a932.gif)
------------------------------------
 
 ## NotepadPy+
 
@@ -49,7 +39,6 @@ A simple application built using PySimpleGUI to allow documenting text files, sa
 **Executable** @ https://github.com/sauravmishra1710/Python-GUI-with-PySimpleGUI/tree/main/Sample%20Executables/NotepadPy%2B.
 
 ![NotepadPy+](https://github.com/sauravmishra1710/Python-GUI-with-PySimpleGUI/blob/main/Sample%20Executables/NotepadPy%2B/NotepadPy%2B%20Demo.gif)
------------------------------------
 
 ## Tic-Tac-Toe
 
@@ -88,7 +77,7 @@ A NASA TV still frame viewer.
 **Repo**: https://github.com/pamoroso/spacestills
 
 ![Spacestills](https://github.com/pamoroso/spacestills/raw/master/spacestills.jpg)
------------------------------------
+
 
 ## eMRTD_face_access
 
@@ -97,7 +86,6 @@ A Biometric (Facial) Access Control System Using eMRTDs (ePassports and eIDs)
 https://github.com/Fethbita/eMRTD_face_access
 
 ![eMRTD_face_access](https://raw.githubusercontent.com/Fethbita/eMRTD_face_access/main/docs/images/demo.gif)
------------------------------------
 
 ## SiTiDiUI
 
@@ -106,6 +94,3 @@ Simple Timing Diagram generator, with a graphical user interface.
 https://github.com/GitNeff/SiTiDiUI
 
 ![SiTiDiUI Screenshot](https://github.com/GitNeff/SiTiDiUI/blob/main/SiTiDiUI_ss.gif)<!-- .element width="400" -->
-
------------------------------------
-
