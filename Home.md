@@ -94,3 +94,10 @@ Simple Timing Diagram generator, with a graphical user interface.
 https://github.com/GitNeff/SiTiDiUI
 
 ![SiTiDiUI Screenshot](https://github.com/GitNeff/SiTiDiUI/blob/main/SiTiDiUI_ss.gif)<!-- .element width="400" -->
+
+## Language Selection for simple i18n
+
+Simple i18n (internationalization) technique for PySimpleGUI programs: Show a language selection window when program starts, then load the translated strings in the selected language.
+
+Code: https://github.com/jerrylususu/PySimpleGUI-Demo-LangSelect
+![Demo-Lang-Select Screenshot](https://github.com/jerrylususu/PySimpleGUI-Demo-LangSelect/blob/main/screenshot.png)
