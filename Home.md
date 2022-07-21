@@ -111,4 +111,5 @@ The application is then compiled using Nuitka for distribution as EXE installer 
 ![image](https://user-images.githubusercontent.com/44692189/172241903-a66b7d9f-0692-4178-81e4-561e3978ed9b.png)
 
 GitHub: https://github.com/infinitepower18/WSA-Sideloader
+
 Microsoft Store: https://www.microsoft.com/store/apps/9NMFSJB25QJR?cid=psgwiki
