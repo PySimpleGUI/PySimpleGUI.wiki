@@ -106,7 +106,7 @@ Code: https://github.com/jerrylususu/PySimpleGUI-Demo-LangSelect
 
 An APK installer for the Windows 11 Subsystem for Android. A custom PySimpleGUI theme has been made to mimic the Windows 11 look and feel, in both light and dark mode depending on the user’s Windows settings.
 
-The application is then compiled using Nuitka for distribution as EXE installer on GitHub, and MSIX package for Microsoft Store. It currently has more than 10,000 downloads from Microsoft Store.
+The application is then compiled using Nuitka for distribution as EXE installer on GitHub, and MSIX package for Microsoft Store. It currently has more than 25,000 downloads.
 
 ![image](https://user-images.githubusercontent.com/44692189/172241903-a66b7d9f-0692-4178-81e4-561e3978ed9b.png)
 
