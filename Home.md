@@ -115,3 +115,8 @@ GitHub: https://github.com/infinitepower18/WSA-Sideloader
 Microsoft Store: https://www.microsoft.com/store/apps/9NMFSJB25QJR?cid=psgwiki
 
 winget: `winget install wsa-sideloader`
+
+## Custom Non-blocking Popup Info Window
+
+Sometimes you want your own self-closing popup window. [This gist](https://gist.github.com/ssweber/bb80335461398d621de90481f55ffecc) shows how to accomplish it, without needing to watch for events in your Main Loop
+
