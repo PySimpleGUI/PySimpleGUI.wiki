@@ -122,5 +122,5 @@ Sometimes you want your own self-closing popup window. [This gist](https://gist.
 
 ## Code snippet to display SVG files! 
 
-Converting them to PNG bytes with cairosvg. You are welcome to add other methods!
+Converting them to PNG bytes with `cairosvg` (simpler, but fails to show some elements) and with `svglib` + `reportlab` (better results, loads raster elements inside the SVG). You are welcome to add other methods!
 https://gist.github.com/villares/c5d097b8a8c6178284ae0a6adfd3e7e5
