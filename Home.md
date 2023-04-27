@@ -120,3 +120,7 @@ winget: `winget install wsa-sideloader`
 
 Sometimes you want your own self-closing popup window. [This gist](https://gist.github.com/ssweber/bb80335461398d621de90481f55ffecc) shows how to accomplish it, without needing to watch for events in your Main Loop
 
+## Code snippet to display SVG files! 
+
+Converting them to PNG bytes with cairosvg. You are welcome to add other methods!
+https://gist.github.com/villares/c5d097b8a8c6178284ae0a6adfd3e7e5
