@@ -124,3 +124,14 @@ Sometimes you want your own self-closing popup window. [This gist](https://gist.
 
 Converting them to PNG bytes with `cairosvg` (simpler, but fails to show some elements) and with `svglib` + `reportlab` (better results, loads raster elements inside the SVG). You are welcome to add other methods!
 https://gist.github.com/villares/c5d097b8a8c6178284ae0a6adfd3e7e5
+
+## Updating Demo Image Viewer with a grid of thumbnails
+
+![image](https://user-images.githubusercontent.com/3694604/236313785-9cf16fff-3f1f-45da-b642-bc07b2aa8fd7.png)
+
+Added an Open Folder button and "instruction messages".
+Switched from os dir operations to modern pathlib.Path to simplify things.
+I disabled the slider because I couldn't fix it :(
+https://gist.github.com/villares/34b40e24dcfb78f3555ca3695e7353d8
+
+
