@@ -112,7 +112,7 @@ The application is then compiled using Nuitka for distribution as EXE installer 
 
 GitHub: https://github.com/infinitepower18/WSA-Sideloader
 
-Microsoft Store: https://apps.microsoft.com/store/detail/wsa-sideloader-apk-installer/9NMFSJB25QJR
+Microsoft Store: https://apps.microsoft.com/store/detail/9NMFSJB25QJR?launch=true&cid=psgwiki&mode=mini
 
 winget: `winget install wsa-sideloader`
 
