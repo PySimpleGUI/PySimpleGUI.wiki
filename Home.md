@@ -134,4 +134,8 @@ Switched from os dir operations to modern pathlib.Path to simplify things.
 I disabled the slider because I couldn't fix it :(
 https://gist.github.com/villares/34b40e24dcfb78f3555ca3695e7353d8
 
+## Adding quick folder navigation to the Image Viewer example (and some metadata extraction with PIL)
 
+![image](https://github.com/PySimpleGUI/PySimpleGUI/assets/3694604/757e9410-86e4-4705-a9ea-262f0e8dce9f)
+
+https://gist.github.com/villares/7e1ec554ba266c2e160419b2f2597a36
