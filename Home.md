@@ -108,7 +108,7 @@ An APK installer for the Windows Subsystem for Android. A custom PySimpleGUI the
 
 The application is then compiled using Nuitka for distribution as EXE installer on GitHub, and MSIX package for Microsoft Store. It currently has more than 100,000 downloads.
 
-![image](https://user-images.githubusercontent.com/44692189/172241903-a66b7d9f-0692-4178-81e4-561e3978ed9b.png)
+<img width="311" alt="image" src="https://github.com/infinitepower18/WSA-Sideloader/assets/44692189/8f0681b8-5597-4719-86d3-405e8d132722">
 
 GitHub: https://github.com/infinitepower18/WSA-Sideloader
 
